@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <RelativeLayout
+        android:id="@+id/songCard"
+        android:background="@color/transparent"
+        android:layout_width="80dp"
+        android:layout_height="110dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/songCardView"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:cardCornerRadius="10dp"
+        android:backgroundTint="@color/transparent"
+        tools:ignore="InvalidId,MissingConstraints">
+
+        <ImageView
+            android:id="@+id/songCover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/song_cover"/>
+
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/discImg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/half_disc"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/songCardView"/>
+
+        <TextView
+            android:id="@+id/songName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/songCardView"
+            android:layout_marginTop="9dp"
+            android:text="Asal Mein"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="11dp" />
+
+
+    </RelativeLayout>
+
+</RelativeLayout>

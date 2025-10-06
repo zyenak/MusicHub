@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/mauve"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/songRow"
+        android:layout_width="325dp"
+        android:layout_height="55dp"
+        android:orientation="horizontal"
+        android:background="@color/transparent"
+        android:gravity="center"
+        android:weightSum="3">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/songCover"
+            android:layout_width="41dp"
+            android:layout_height="41dp"
+            android:layout_marginRight="15dp"
+            app:cardCornerRadius="5dp">
+
+            <ImageView
+                android:id="@+id/songCoverImg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/song_cover"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:weightSum="2"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/songName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Asal Mein"
+                android:textSize="14dp"
+                android:textColor="@color/white"/>
+            <TextView
+                android:id="@+id/artistName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Darshan Raval"
+                android:alpha="0.5"
+                android:textColor="@color/white"/>
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/queueButton"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_weight="1"
+            android:src="@drawable/queue_icon"/>
+
+    </LinearLayout>
+
+</LinearLayout>

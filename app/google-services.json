@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376850201031",
+    "project_id": "music-hub-f5a49",
+    "storage_bucket": "music-hub-f5a49.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376850201031:android:b574748bd2074f92f2c1e2",
+        "android_client_info": {
+          "package_name": "com.example.musichub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzlQxZvdbsqJlPYBBRqPCMlmb6kSir-jE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="albums_rv_horizontal_padding">145dp</dimen>
+    <dimen name="songs_rv_horizontal_padding">195dp</dimen>
+    <dimen name="albums_rv_vertical_padding">345dp</dimen>
+    <dimen name="playlist_rv_vertical_padding">85dp</dimen>
+</resources>

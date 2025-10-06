@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="25dp"
+    android:background="@drawable/background"
+    android:orientation="vertical"
+    tools:context=".profile">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="7dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:weightSum="5">
+
+            <ImageView
+                android:id="@+id/done_button"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginRight="22dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@drawable/done"
+                android:contentDescription="done" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="24dp"
+                android:textStyle="bold"
+                android:layout_weight="5"
+                android:text="Profile"
+                android:textColor="@color/orange"/>
+
+            <ImageView
+                android:id="@+id/logout"
+<<<<<<< Updated upstream
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+=======
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+>>>>>>> Stashed changes
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/logout"/>
+
+        </LinearLayout>
+
+
+
+        <!--        IMAGE           -->
+        <de.hdodenhof.circleimageview.CircleImageView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="100dp"
+            android:src="@drawable/dp"/>
+        <TextView
+            android:id="@+id/changedp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/dp"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:textSize="18dp"
+            android:text="Change Profile Picture"
+            android:textStyle="bold"
+            android:textIsSelectable="true"
+            android:textColor="@color/orange"/>
+    </RelativeLayout>
+
+
+<!--    This Layout will be used for inserting image of rectangle and then fields inside -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginLeft="15dp">
+
+<!--        NAME BOX        -->
+        <ImageView
+            android:id="@+id/namebox1"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:src="@drawable/button_orange"/>
+        <TextView
+            android:id="@+id/fullname"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Full Name"
+            android:paddingLeft="15dp"
+            android:paddingTop="8dp"
+            android:textSize="10dp"
+            android:alpha="0.5"/>
+        <EditText
+            android:id="@+id/name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:hint="Sabeen Fatima"
+            android:paddingLeft="15dp"
+            android:layout_marginTop="13dp"
+            android:textSize="12dp"
+            android:inputType="text"
+            android:textColorHint="#A6FFFFFF"
+
+            />
+
+<!--        EMAIL BOX        -->
+        <ImageView
+            android:id="@+id/namebox2"
+            android:layout_below="@id/namebox1"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:src="@drawable/button_orange"/>
+        <TextView
+            android:id="@+id/emailTextBox"
+            android:layout_below="@id/namebox1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Email"
+            android:paddingLeft="15dp"
+            android:paddingTop="28dp"
+            android:textSize="10dp"
+            android:alpha="0.5"/>
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/emailTextBox"
+            android:textColor="@color/white"
+            android:hint="sabeenfatimaofficial@gmail.com"
+            android:paddingLeft="15dp"
+            android:layout_marginTop="-9dp"
+            android:textSize="12dp"
+            android:inputType="textEmailAddress"
+            android:textColorHint="#A6FFFFFF"/>
+
+<!--        DOB BOX        -->
+        <ImageView
+            android:id="@+id/namebox3"
+            android:layout_below="@id/namebox2"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:src="@drawable/button_orange"/>
+        <TextView
+            android:id="@+id/dob"
+            android:layout_below="@id/namebox2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Date of Birth"
+            android:paddingLeft="15dp"
+            android:paddingTop="28dp"
+            android:textSize="10dp"
+            android:alpha="0.5"/>
+        <EditText
+            android:id="@+id/dateOfBirth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/dob"
+            android:inputType="text"
+            android:textColor="@color/white"
+            android:hint="01/01/2001"
+            android:paddingLeft="15dp"
+            android:layout_marginTop="-9dp"
+            android:textSize="12dp"
+            android:textColorHint="#A6FFFFFF"/>
+
+<!--        Country BOX        -->
+        <ImageView
+            android:id="@+id/namebox4"
+            android:layout_below="@id/namebox3"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:src="@drawable/button_orange"/>
+        <TextView
+            android:id="@+id/countryTextBox"
+            android:layout_below="@id/namebox3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Country"
+            android:paddingLeft="15dp"
+            android:paddingTop="28dp"
+            android:textSize="10dp"
+            android:alpha="0.5"/>
+        <EditText
+            android:id="@+id/country"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/countryTextBox"
+            android:inputType="text"
+            android:textColor="@color/white"
+            android:hint="Pakistan"
+            android:paddingLeft="15dp"
+            android:layout_marginTop="-9dp"
+            android:textSize="12dp"
+            android:textColorHint="#A6FFFFFF"/>
+
+        <TextView
+            android:id="@+id/resetPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/country"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:textSize="15dp"
+            android:text="Reset Password"
+            android:textIsSelectable="true"
+            android:textColor="@color/orange"/>
+
+        <TextView
+            android:id="@+id/resetPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/country"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:textSize="15dp"
+            android:text="Reset Password"
+            android:textIsSelectable="true"
+            android:textColor="@color/orange"/>
+
+    </RelativeLayout>
+</LinearLayout>
